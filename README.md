@@ -3,7 +3,7 @@
 Built output only, for real-device visual QA of `Momentum-App` before it is
 merged. No source, no history.
 
-- Built from application source `0dc1b59` (Momentum-App, branch
+- Built from application source `d5dc9cb` (Momentum-App, branch
   `claude/momentum-wp4`): **the night run of 9 to 10 December 2026 — WP4
   blocks 3b, 4 and 5 and the own review after them** (D235–D241).
   **3b:** a set that beats the record says so in its row, with what it is
@@ -20,8 +20,8 @@ merged. No source, no history.
   history, «Daten dieser App löschen». Built with
   `--base=/Momentum-preview/`,
   `VITE_MOMENTUM_DB=momentum-gym-preview-nacht` and
-  `VITE_MOMENTUM_PREVIEW=1`; the script is `assets/index-Dq0F-IvS.js`, the stylesheet
-  `assets/index-eNSGb35D.css` and the body's chunk `assets/BodyViewer-DBxTAo9g.js`.
+  `VITE_MOMENTUM_PREVIEW=1`; the script is `assets/index-DPT-WoEn.js`, the stylesheet
+  `assets/index-DJssPU4L.css` and the body's chunk `assets/BodyViewer-C7l-WZn-.js`.
 - **This preview keeps its data in a new database of its own**,
   `momentum-gym-preview-nacht`: a day's write window is seven days from the
   first snapshot of a database (K11), and the data of the block 3a preview
