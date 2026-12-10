@@ -3,46 +3,41 @@
 Built output only, for real-device visual QA of `Momentum-App` before it is
 merged. No source, no history.
 
-- Built from application source `7bae0c1` (Momentum-App, branch
-  `claude/momentum-wp4`): **the night run of 9 to 10 December 2026 — WP4
-  blocks 3b, 4 and 5 and the own review after them** (D235–D241).
-  **Since the morning of 10 December it carries D242 too:** a place
-  pulled beyond its start shows the stage's violet under the status bar,
-  not the light ground — the owner's finding on his iPhone, his to check.
-  **3b:** a set that beats the record says so in its row, with what it is
-  more; a set far above the rest is asked about before it is stored; the
-  workout ends on a screen that says what was done; the exercise detail in
-  its new form. A set confirms itself when something was typed and the row
-  is left (D237), and the body stands whole again after a detail (D236).
-  **4:** «Pläne» as cards, a plan as a place that stores every change at
-  once, «Training starten» asks which workout, the search as one tall sheet
-  with two filters and several choices, an exercise of one's own, rows
-  sorted by their handle and swiped away. **5:** 46 milestones derived from
-  the sets, «Erfolge», the pause as a switch, «Letzte 7 Tage» in the
-  settings, the settings in their new form, the bodyweight with its
-  history, «Daten dieser App löschen». Built with
-  `--base=/Momentum-preview/`,
-  `VITE_MOMENTUM_DB=momentum-gym-preview-nacht` and
-  `VITE_MOMENTUM_PREVIEW=1`; the script is `assets/index-YpX99_tH.js`, the stylesheet
-  `assets/index-hyMspGIC.css` and the body's chunk `assets/BodyViewer-ZJ0SmXE3.js`.
+- Built from application source `224cfa7` (Momentum-App, branch
+  `claude/momentum-wp4-nachtlauf-qd4jnb`): **the release candidate of WP4
+  with the owner's two findings from his iPhone** (D205–D251). After
+  «Beenden», «Training starten» asks again and the choice begins a workout
+  of its own — a day can hold more than one and still counts once, and
+  today's ended ones stand under «Heute» (D250); a set's row starts empty,
+  last time stands grey in it, only what is typed is stored, and no field
+  is marked when it is tapped (D251). Before that, since the morning: the
+  arrows above the keyboard reach no field under a sheet (D244); a free
+  workout keeps its order (D245); «Zuletzt gesichert am …» (D246); words
+  and small rules (D247); the check data in a preview build and in no
+  other (D248). Built with `--base=/Momentum-preview/`,
+  `VITE_MOMENTUM_DB=momentum-gym-preview-rc2` and
+  `VITE_MOMENTUM_PREVIEW=1`; the script is `assets/index-VBFOQ_Kf.js`, the stylesheet
+  `assets/index-B7HqYI2v.css` and the body's chunk `assets/BodyViewer-ElC8aGSn.js`.
 - **This preview keeps its data in a new database of its own**,
-  `momentum-gym-preview-nacht`: a day's write window is seven days from the
-  first snapshot of a database (K11), and the data of the block 3a preview
-  were set up under one day. So it **starts empty, with the introduction**
-  — on every device, also one that used the preview of block 3a; that
-  database stays where it is and is no longer opened.
+  `momentum-gym-preview-rc2` (D250: a new database, not a migration). So
+  it **starts empty, with the introduction** — on every device, also one
+  that used an earlier preview of WP4; those databases stay where they are
+  and are no longer opened. A backup of an earlier preview of WP4 can be
+  imported. What is entered here stays in this database for every later
+  publish of this candidate; at the go-live it reaches the live app as a
+  backup.
 - **The check data are loaded by hand:** walk the introduction, then
   Einstellungen → «Prüfdaten laden» → «Ersetzen». That replaces what the
   preview holds on the device with a profile that has trained for weeks —
   with three plans, a bodyweight history, six milestones reached and forty
   open, a streak with a held week and a pause in it. The row exists in a
-  preview build only. The profile is a backup like any other and brings
-  its language, German, with it: switch to English after loading it.
-- **What to check** is section 10 of
-  `docs/wp4/stop-berichte/review-nacht-2026-12-10.md` in `Momentum-App`:
-  the ten most important first — the body after a detail, a set that
-  confirms itself, a record, the question, the closing, dragging and
-  swiping, the search, the pause, «Letzte 7 Tage» — then screen by screen.
+  preview build only, and since D248 a live build does not even contain
+  it; it stands a moment after the settings, once its file has arrived.
+  The profile is a backup like any other and brings its language, German,
+  with it: switch to English after loading it.
+- **What to check** is `docs/device-tests.md` in `Momentum-App`: the ten
+  most important first, then what the contract leaves to the device, then
+  screen by screen. The report is `docs/wp4/stop-berichte/stop-6.md`.
 - **«Daten dieser App löschen»** empties this preview's database and
   nothing else; the introduction follows, and the check data can be loaded
   again.
@@ -86,6 +81,6 @@ file carried `default` (D149, D163).
 
 **Pages publishes from `main` only** (`.github/workflows/pages.yml`, on push
 to `main` or a manual run). This build was pushed to `main` itself, as a
-fast-forward of the block 3a build (`a88a83c`, from `f9dd16c`).
+fast-forward of the one before it.
 
 Delete this repository once the review is done.
