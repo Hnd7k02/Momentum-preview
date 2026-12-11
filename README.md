@@ -3,9 +3,9 @@
 Built output only, for real-device visual QA of `Momentum-App` before it is
 merged. No source, no history.
 
-- Built from application source `d448488` (Momentum-App, branch
-  `claude/momentum-wp4-nachtlauf-qd4jnb`): **the release candidate of WP4
-  with the owner's two findings from his iPhone** (D205–D251). After
+- Built from application source `8c3c70f` (Momentum-App, branch
+  `claude/momentum-wp4`): **the release candidate of WP4
+  with the owner's two findings from his iPhone** (D205–D252). After
   «Beenden», «Training starten» asks again and the choice begins a workout
   of its own — a day can hold more than one and still counts once, and
   today's ended ones stand under «Heute» (D250); a set's row starts empty,
@@ -15,18 +15,21 @@ merged. No source, no history.
   continues the workout that runs and says so, a half-typed row holds one
   tap and not every one, a grey number in pounds typed as it stands is
   last time's load to the gram, what Back kept follows the workout — and
-  the dock, whose start keeps its word inside it at every width. Before
-  that, since the morning: the
+  the dock, whose start keeps its word inside it at every width. **And
+  D252**: pulled down hard, a place's top stays the stage's violet and
+  never turns light — the light ground is an element of its own in every
+  scroll port. Before that, since the morning: the
   arrows above the keyboard reach no field under a sheet (D244); a free
   workout keeps its order (D245); «Zuletzt gesichert am …» (D246); words
   and small rules (D247); the check data in a preview build and in no
   other (D248). Built with `--base=/Momentum-preview/`,
   `VITE_MOMENTUM_DB=momentum-gym-preview-rc2` and
-  `VITE_MOMENTUM_PREVIEW=1`; the script is `assets/index-BOsuEzCR.js`, the stylesheet
-  `assets/index-C4-akOcm.css` and the body's chunk `assets/BodyViewer-CnNJaVGN.js`.
+  `VITE_MOMENTUM_PREVIEW=1`; the script is `assets/index-BD9f8lSE.js`, the stylesheet
+  `assets/index-DB1CsRUV.css` and the body's chunk `assets/BodyViewer-DS3jRSqZ.js`.
 - **This preview keeps its data in a new database of its own**,
   `momentum-gym-preview-rc2` (D250: a new database, not a migration) — the
-  same as the publish of `224cfa7`, so what was entered there stays. A
+  same as the publishes of `224cfa7` and `d448488`, so what was entered
+  there stays. A
   device that used only an earlier preview of WP4 **starts empty, with the
   introduction**; those databases stay where they are and are no longer
   opened. A backup of an earlier preview of WP4 can be
